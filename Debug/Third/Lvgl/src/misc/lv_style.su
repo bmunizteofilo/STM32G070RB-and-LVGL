@@ -1,0 +1,12 @@
+../Third/Lvgl/src/misc/lv_style.h:494:30:lv_style_get_prop_inlined	16	static
+../Third/Lvgl/src/misc/lv_style.c:175:6:lv_style_init	8	static
+../Third/Lvgl/src/misc/lv_style.c:189:6:lv_style_reset	8	static
+../Third/Lvgl/src/misc/lv_style.c:200:17:lv_style_register_prop	16	static
+../Third/Lvgl/src/misc/lv_style.c:236:17:lv_style_get_num_custom_props	0	static
+../Third/Lvgl/src/misc/lv_style.c:241:6:lv_style_remove_prop	32	static
+../Third/Lvgl/src/misc/lv_style.c:286:6:lv_style_set_prop	24	static
+../Third/Lvgl/src/misc/lv_style.c:335:16:lv_style_get_prop	8	static
+../Third/Lvgl/src/misc/lv_style.c:340:6:lv_style_transition_dsc_init	24	static
+../Third/Lvgl/src/misc/lv_style.c:351:18:lv_style_prop_get_default	8	static
+../Third/Lvgl/src/misc/lv_style.c:415:6:lv_style_is_empty	0	static
+../Third/Lvgl/src/misc/lv_style.c:422:9:_lv_style_prop_lookup_flags	0	static

@@ -1,0 +1,7 @@
+../Third/Lvgl/src/core/lv_obj_class.c:167:13:lv_obj_construct	16	static
+../Third/Lvgl/src/core/lv_obj_class.c:185:17:get_instance_size	0	static
+../Third/Lvgl/src/core/lv_obj_class.c:46:12:lv_obj_class_create_obj	16	static
+../Third/Lvgl/src/core/lv_obj_class.c:126:6:_lv_obj_destruct	8	static
+../Third/Lvgl/src/core/lv_obj_class.c:139:6:lv_obj_is_editable	0	static
+../Third/Lvgl/src/core/lv_obj_class.c:151:6:lv_obj_is_group_def	0	static
+../Third/Lvgl/src/core/lv_obj_class.c:96:6:lv_obj_class_init_obj	16	static

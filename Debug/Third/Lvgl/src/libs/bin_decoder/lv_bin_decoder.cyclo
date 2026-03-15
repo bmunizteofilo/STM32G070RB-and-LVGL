@@ -1,0 +1,15 @@
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:661:20:load_indexed	1
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:978:20:decode_indexed_line	9
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:1130:13:bin_decoder_cache_free_cb	2
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:109:13:lv_bin_decoder_info	10
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:525:13:free_decoder_data	5
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:1026:20:fs_read_file_at	3
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:542:20:decode_indexed	17
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:799:20:decode_alpha_only	12
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:363:13:lv_bin_decoder_get_area	20
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:508:25:get_decoder_data	3
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:1044:20:decompress_image	6
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:869:20:decode_compressed	17
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:176:13:lv_bin_decoder_open	25
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:344:6:lv_bin_decoder_close	4
+../Third/Lvgl/src/libs/bin_decoder/lv_bin_decoder.c:91:6:lv_bin_decoder_init	2

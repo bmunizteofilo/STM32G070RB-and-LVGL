@@ -1,0 +1,4 @@
+../Third/Lvgl/src/draw/sw/lv_draw_sw_line.c:100:35:draw_line_hor	104	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_line.c:175:35:draw_line_ver	96	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_line.c:246:35:draw_line_skew	392	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_line.c:45:6:lv_draw_sw_line	104	static

@@ -1,0 +1,7 @@
+../Third/Lvgl/src/draw/lv_draw_image.c:221:13:img_decode_and_draw	8
+../Third/Lvgl/src/draw/lv_draw_image.c:46:6:lv_draw_image_dsc_init	1
+../Third/Lvgl/src/draw/lv_draw_image.c:57:6:lv_draw_layer	1
+../Third/Lvgl/src/draw/lv_draw_image.c:76:6:lv_draw_image	4
+../Third/Lvgl/src/draw/lv_draw_image.c:107:16:lv_image_src_get_type	4
+../Third/Lvgl/src/draw/lv_draw_image.c:124:6:_lv_draw_image_normal_helper	7
+../Third/Lvgl/src/draw/lv_draw_image.c:164:6:_lv_draw_image_tiled_helper	6

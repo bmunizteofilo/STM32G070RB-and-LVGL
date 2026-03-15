@@ -1,0 +1,4 @@
+../Third/Lvgl/src/draw/sw/lv_draw_sw_gradient.c:42:20:allocate_item	3
+../Third/Lvgl/src/draw/sw/lv_draw_sw_gradient.c:82:28:lv_gradient_color_calculate	6
+../Third/Lvgl/src/draw/sw/lv_draw_sw_gradient.c:62:13:lv_gradient_get	4
+../Third/Lvgl/src/draw/sw/lv_draw_sw_gradient.c:135:6:lv_gradient_cleanup	1

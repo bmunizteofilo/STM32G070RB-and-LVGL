@@ -1,0 +1,11 @@
+../Third/Lvgl/src/font/lv_binfont_loader.c:162:23:init_bit_iterator	1
+../Third/Lvgl/src/font/lv_binfont_loader.c:171:21:read_bits	4
+../Third/Lvgl/src/font/lv_binfont_loader.c:193:12:read_bits_signed	2
+../Third/Lvgl/src/font/lv_binfont_loader.c:219:13:load_cmaps_tables	13
+../Third/Lvgl/src/font/lv_binfont_loader.c:202:12:read_label	4
+../Third/Lvgl/src/font/lv_binfont_loader.c:286:16:load_cmaps	4
+../Third/Lvgl/src/font/lv_binfont_loader.c:315:16:load_glyph	24
+../Third/Lvgl/src/font/lv_binfont_loader.c:118:6:lv_binfont_destroy	8
+../Third/Lvgl/src/font/lv_binfont_loader.c:565:9:load_kern	16
+../Third/Lvgl/src/font/lv_binfont_loader.c:460:13:lvgl_load_font	13
+../Third/Lvgl/src/font/lv_binfont_loader.c:81:13:lv_binfont_create	5

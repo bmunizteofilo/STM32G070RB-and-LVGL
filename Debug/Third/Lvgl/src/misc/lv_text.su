@@ -1,0 +1,17 @@
+../Third/Lvgl/src/misc/lv_text.h:175:20:_lv_text_is_a_word	0	static
+../Third/Lvgl/src/misc/lv_text.c:465:16:lv_text_utf8_size	0	static
+../Third/Lvgl/src/misc/lv_text.c:483:17:lv_text_unicode_to_utf8	16	static
+../Third/Lvgl/src/misc/lv_text.c:547:17:lv_text_utf8_next	24	static
+../Third/Lvgl/src/misc/lv_text.c:622:17:lv_text_utf8_prev	24	static
+../Third/Lvgl/src/misc/lv_text.c:655:17:lv_text_utf8_get_byte_id	24	static
+../Third/Lvgl/src/misc/lv_text.c:675:17:lv_text_utf8_get_char_id	24	static
+../Third/Lvgl/src/misc/lv_text.c:694:17:lv_text_utf8_get_length	24	static
+../Third/Lvgl/src/misc/lv_text.c:519:17:lv_text_utf8_conv_wc	24	static
+../Third/Lvgl/src/misc/lv_text.c:170:17:lv_text_get_next_word	64	static
+../Third/Lvgl/src/misc/lv_text.c:276:10:_lv_text_get_next_line	56	static
+../Third/Lvgl/src/misc/lv_text.c:370:6:_lv_text_ins	32	static
+../Third/Lvgl/src/misc/lv_text.c:391:6:_lv_text_cut	32	static
+../Third/Lvgl/src/misc/lv_text.c:407:8:_lv_text_set_text_vfmt	32	static
+../Third/Lvgl/src/misc/lv_text.c:449:6:_lv_text_encoded_letter_next_2	24	static
+../Third/Lvgl/src/misc/lv_text.c:339:9:lv_text_get_width	40	static
+../Third/Lvgl/src/misc/lv_text.c:92:6:lv_text_get_size	56	static

@@ -1,0 +1,6 @@
+../Third/Lvgl/src/widgets/win/lv_win.c:91:13:lv_win_constructor	1
+../Third/Lvgl/src/widgets/win/lv_win.c:44:12:lv_win_create	1
+../Third/Lvgl/src/widgets/win/lv_win.c:77:12:lv_win_get_header	1
+../Third/Lvgl/src/widgets/win/lv_win.c:52:12:lv_win_add_title	1
+../Third/Lvgl/src/widgets/win/lv_win.c:62:12:lv_win_add_button	2
+../Third/Lvgl/src/widgets/win/lv_win.c:82:12:lv_win_get_content	1

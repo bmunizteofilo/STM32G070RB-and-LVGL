@@ -1,0 +1,8 @@
+../Third/Lvgl/src/widgets/switch/lv_switch.c:215:13:lv_switch_anim_completed	1
+../Third/Lvgl/src/widgets/switch/lv_switch.c:205:13:lv_switch_anim_exec_cb	1
+../Third/Lvgl/src/widgets/switch/lv_switch.c:101:13:lv_switch_destructor	1
+../Third/Lvgl/src/widgets/switch/lv_switch.c:226:13:lv_switch_trigger_anim	5
+../Third/Lvgl/src/widgets/switch/lv_switch.c:146:13:draw_main	5
+../Third/Lvgl/src/widgets/switch/lv_switch.c:109:13:lv_switch_event	10
+../Third/Lvgl/src/widgets/switch/lv_switch.c:85:13:lv_switch_constructor	1
+../Third/Lvgl/src/widgets/switch/lv_switch.c:73:12:lv_switch_create	1

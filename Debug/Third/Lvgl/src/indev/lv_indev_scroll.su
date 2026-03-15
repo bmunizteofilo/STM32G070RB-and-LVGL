@@ -1,0 +1,14 @@
+../Third/Lvgl/src/indev/lv_indev_scroll.c:562:13:scroll_limit_diff	12	static
+../Third/Lvgl/src/indev/lv_indev_scroll.c:585:16:scroll_throw_predict_y	16	static
+../Third/Lvgl/src/indev/lv_indev_scroll.c:599:16:scroll_throw_predict_x	16	static
+../Third/Lvgl/src/indev/lv_indev_scroll.c:516:16:find_snap_point_y	64	static
+../Third/Lvgl/src/indev/lv_indev_scroll.c:461:16:find_snap_point_x	64	static
+../Third/Lvgl/src/indev/lv_indev_scroll.c:393:13:init_scroll_limits	24	static
+../Third/Lvgl/src/indev/../core/lv_obj_style.h:335:23:lv_obj_get_style_transform_scale_x_safe	16	static
+../Third/Lvgl/src/indev/../core/lv_obj_style.h:341:23:lv_obj_get_style_transform_scale_y_safe	16	static
+../Third/Lvgl/src/indev/lv_indev_scroll.c:262:19:find_scroll_obj	96	static
+../Third/Lvgl/src/indev/lv_indev_scroll.c:613:16:elastic_diff	48	static
+../Third/Lvgl/src/indev/lv_indev_scroll.c:47:6:_lv_indev_scroll_handler	56	static
+../Third/Lvgl/src/indev/lv_indev_scroll.c:115:6:_lv_indev_scroll_throw_handler	48	static
+../Third/Lvgl/src/indev/lv_indev_scroll.c:227:9:lv_indev_scroll_throw_predict	16	static
+../Third/Lvgl/src/indev/lv_indev_scroll.c:252:6:lv_indev_scroll_get_snap_dist	16	static

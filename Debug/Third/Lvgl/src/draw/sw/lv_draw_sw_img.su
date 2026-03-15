@@ -1,0 +1,3 @@
+../Third/Lvgl/src/draw/sw/lv_draw_sw_img.c:175:13:img_draw_core	216	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_img.c:160:6:lv_draw_sw_image	8	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_img.c:70:6:lv_draw_sw_layer	104	static

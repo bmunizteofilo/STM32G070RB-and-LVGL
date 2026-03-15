@@ -1,0 +1,6 @@
+../Third/Lvgl/src/font/../misc/lv_text.h:230:20:_lv_text_is_marker	11
+../Third/Lvgl/src/font/lv_font.c:45:14:lv_font_get_glyph_bitmap	2
+../Third/Lvgl/src/font/lv_font.c:53:6:lv_font_glyph_release_draw_data	3
+../Third/Lvgl/src/font/lv_font.c:62:6:lv_font_get_glyph_dsc	10
+../Third/Lvgl/src/font/lv_font.c:120:10:lv_font_get_glyph_width	3
+../Third/Lvgl/src/font/lv_font.c:132:6:lv_font_set_kerning	2

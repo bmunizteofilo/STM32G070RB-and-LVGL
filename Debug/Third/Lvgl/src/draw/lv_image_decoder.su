@@ -1,0 +1,17 @@
+../Third/Lvgl/src/draw/lv_image_decoder.c:366:17:img_width_to_stride	8	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:306:29:image_decoder_get_info	24	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:69:6:_lv_image_decoder_init	8	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:96:6:_lv_image_decoder_deinit	8	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:108:13:lv_image_decoder_get_info	8	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:116:13:lv_image_decoder_open	16	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:157:13:lv_image_decoder_get_area	16	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:166:6:lv_image_decoder_close	8	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:182:22:lv_image_decoder_create	8	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:194:6:lv_image_decoder_delete	8	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:200:22:lv_image_decoder_get_next	8	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:208:6:lv_image_decoder_set_info_cb	0	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:213:6:lv_image_decoder_set_open_cb	0	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:218:6:lv_image_decoder_set_get_area_cb	0	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:223:6:lv_image_decoder_set_close_cb	0	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:228:6:lv_image_decoder_set_cache_free_cb	0	static
+../Third/Lvgl/src/draw/lv_image_decoder.c:258:17:lv_image_decoder_post_process	16	static

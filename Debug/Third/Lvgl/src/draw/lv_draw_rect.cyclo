@@ -1,0 +1,5 @@
+../Third/Lvgl/src/draw/lv_draw_rect.c:39:28:lv_draw_rect_dsc_init	1
+../Third/Lvgl/src/draw/lv_draw_rect.c:58:6:lv_draw_fill_dsc_init	1
+../Third/Lvgl/src/draw/lv_draw_rect.c:65:6:lv_draw_border_dsc_init	1
+../Third/Lvgl/src/draw/lv_draw_rect.c:73:6:lv_draw_box_shadow_dsc_init	1
+../Third/Lvgl/src/draw/lv_draw_rect.c:80:6:lv_draw_rect	33

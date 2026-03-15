@@ -1,0 +1,8 @@
+../Third/Lvgl/src/draw/sw/../../misc/../font/../draw/../misc/lv_color.h:347:46:lv_color_16_16_mix	8	static
+../Third/Lvgl/src/draw/sw/../../misc/../font/../draw/../misc/lv_color_op.h:67:28:lv_color_mix32	24	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_transform.c:244:13:transform_rgb888	88	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_transform.c:340:13:transform_argb8888	88	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_transform.c:433:13:transform_rgb565a8	96	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_transform.c:541:13:transform_a8	64	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_transform.c:615:13:transform_point_upscaled	16	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_transform.c:82:6:lv_draw_sw_transform	216	static

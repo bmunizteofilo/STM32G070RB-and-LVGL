@@ -1,0 +1,3 @@
+../Third/Lvgl/src/draw/sw/lv_draw_sw_arc.c:218:13:add_circle	40	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_arc.c:238:13:get_rounded_area	32	static
+../Third/Lvgl/src/draw/sw/lv_draw_sw_arc.c:49:6:lv_draw_sw_arc	584	static

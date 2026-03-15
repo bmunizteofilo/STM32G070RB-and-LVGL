@@ -1,0 +1,12 @@
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:197:13:destroy_cb	8	static
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:394:17:cnt_get_data_size_cb	0	static
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:400:17:size_get_data_size_cb	0	static
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:360:13:drop_all_cb	24	static
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:329:13:drop_cb	32	static
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:302:13:remove_cb	24	static
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:95:15:alloc_new_node	40	static
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:249:27:add_cb	32	static
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:212:27:get_cb	24	static
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:149:13:init_cnt_cb	16	static
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:173:13:init_size_cb	16	static
+../Third/Lvgl/src/misc/cache/_lv_cache_lru_rb.c:136:15:alloc_cb	8	static

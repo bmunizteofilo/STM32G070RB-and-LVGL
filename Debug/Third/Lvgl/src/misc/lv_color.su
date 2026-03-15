@@ -1,0 +1,12 @@
+../Third/Lvgl/src/misc/lv_color_op.h:49:48:lv_color_mix	32	static
+../Third/Lvgl/src/misc/lv_color.c:44:9:lv_color_format_get_bpp	0	static
+../Third/Lvgl/src/misc/lv_color.c:76:6:lv_color_format_has_alpha	0	static
+../Third/Lvgl/src/misc/lv_color.c:95:14:lv_color_to_32	16	static
+../Third/Lvgl/src/misc/lv_color.c:105:10:lv_color_to_u16	8	static
+../Third/Lvgl/src/misc/lv_color.c:110:10:lv_color_to_u32	8	static
+../Third/Lvgl/src/misc/lv_color.c:115:12:lv_color_lighten	40	static
+../Third/Lvgl/src/misc/lv_color.c:121:12:lv_color_darken	40	static
+../Third/Lvgl/src/misc/lv_color.c:256:19:lv_color_filter_shade_cb	24	static
+../Third/Lvgl/src/misc/lv_color.c:126:12:lv_color_hsv_to_rgb	48	static
+../Third/Lvgl/src/misc/lv_color.c:184:16:lv_color_rgb_to_hsv	48	static
+../Third/Lvgl/src/misc/lv_color.c:235:16:lv_color_to_hsv	24	static

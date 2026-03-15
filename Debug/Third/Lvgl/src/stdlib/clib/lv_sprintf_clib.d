@@ -1,0 +1,8 @@
+Third/Lvgl/src/stdlib/clib/lv_sprintf_clib.o: \
+ ../Third/Lvgl/src/stdlib/clib/lv_sprintf_clib.c \
+ ../Third/Lvgl/src/stdlib/clib/../../lv_conf_internal.h \
+ ../Third/Lvgl/src/stdlib/clib/../../lv_conf_kconfig.h \
+ C:/Users/Bruno/STM32CubeIDE/Workspace_drivers_f070/stm32g0_display/Third/Lvgl/lv_conf.h
+../Third/Lvgl/src/stdlib/clib/../../lv_conf_internal.h:
+../Third/Lvgl/src/stdlib/clib/../../lv_conf_kconfig.h:
+C:/Users/Bruno/STM32CubeIDE/Workspace_drivers_f070/stm32g0_display/Third/Lvgl/lv_conf.h:

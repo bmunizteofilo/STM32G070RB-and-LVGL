@@ -1,0 +1,3 @@
+../Drivers/Third/Display/lv_port_disp.c:49:13:my_lvgl_flush_cb	32	static
+../Drivers/Third/Display/lv_port_disp.c:30:13:_dma_done_cb	8	static
+../Drivers/Third/Display/lv_port_disp.c:36:6:lv_port_disp_init	16	static

@@ -1,0 +1,14 @@
+../Third/Lvgl/src/widgets/msgbox/../../core/../display/lv_display.h:401:26:lv_layer_top	8	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:104:12:lv_msgbox_create	16	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:136:12:lv_msgbox_add_title	16	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:161:12:lv_msgbox_add_header_button	16	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:182:12:lv_msgbox_add_text	16	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:193:12:lv_msgbox_add_footer_button	16	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:220:12:lv_msgbox_add_close_button	8	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:227:12:lv_msgbox_get_header	0	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:234:12:lv_msgbox_get_footer	0	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:241:12:lv_msgbox_get_content	0	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:248:12:lv_msgbox_get_title	0	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:255:6:lv_msgbox_close	8	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:271:13:msgbox_close_click_event_cb	8	static
+../Third/Lvgl/src/widgets/msgbox/lv_msgbox.c:261:6:lv_msgbox_close_async	8	static

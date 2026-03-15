@@ -1,0 +1,11 @@
+../Third/Lvgl/src/libs/tjpgd/tjpgd.c:132:15:alloc_pool	2
+../Third/Lvgl/src/libs/tjpgd/tjpgd.c:158:16:create_qt_tbl	6
+../Third/Lvgl/src/libs/tjpgd/tjpgd.c:194:16:create_huffman_tbl	14
+../Third/Lvgl/src/libs/tjpgd/tjpgd.c:285:12:huffext	12
+../Third/Lvgl/src/libs/tjpgd/tjpgd.c:438:12:bitext	8
+../Third/Lvgl/src/libs/tjpgd/tjpgd.c:610:13:block_idct	3
+../Third/Lvgl/src/libs/tjpgd/tjpgd.c:534:9:jd_restart	7
+../Third/Lvgl/src/libs/tjpgd/tjpgd.c:735:9:jd_mcu_load	19
+../Third/Lvgl/src/libs/tjpgd/tjpgd.c:826:9:jd_mcu_output	13
+../Third/Lvgl/src/libs/tjpgd/tjpgd.c:940:9:jd_prepare	52
+../Third/Lvgl/src/libs/tjpgd/tjpgd.c:1101:9:jd_decomp	9

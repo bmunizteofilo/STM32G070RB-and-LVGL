@@ -1,0 +1,5 @@
+../Third/Lvgl/src/lv_init.c:78:20:lv_global_init	2
+../Third/Lvgl/src/lv_init.c:106:20:_lv_cleanup_devices	2
+../Third/Lvgl/src/lv_init.c:117:6:lv_is_initialized	1
+../Third/Lvgl/src/lv_init.c:127:6:lv_init	2
+../Third/Lvgl/src/lv_init.c:312:6:lv_deinit	3

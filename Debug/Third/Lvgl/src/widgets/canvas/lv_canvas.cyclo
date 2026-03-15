@@ -1,0 +1,15 @@
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:349:13:lv_canvas_constructor	1
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:355:13:lv_canvas_destructor	2
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:54:12:lv_canvas_create	1
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:66:6:lv_canvas_set_buffer	3
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:85:6:lv_canvas_set_draw_buf	3
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:102:6:lv_canvas_set_px	8
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:155:6:lv_canvas_set_palette	1
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:172:17:lv_canvas_get_draw_buf	1
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:180:14:lv_canvas_get_px	6
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:226:18:lv_canvas_get_image	1
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:234:14:lv_canvas_get_buf	2
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:249:6:lv_canvas_copy_buf	5
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:263:6:lv_canvas_fill_bg	14
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:320:6:lv_canvas_init_layer	4
+../Third/Lvgl/src/widgets/canvas/lv_canvas.c:337:6:lv_canvas_finish_layer	2

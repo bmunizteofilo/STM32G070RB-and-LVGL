@@ -1,0 +1,8 @@
+../Third/Lvgl/src/stdlib/builtin/lv_string_builtin.c:56:30:lv_memcpy	12	static
+../Third/Lvgl/src/stdlib/builtin/lv_string_builtin.c:118:28:lv_memset	8	static
+../Third/Lvgl/src/stdlib/builtin/lv_string_builtin.c:148:30:lv_memmove	8	static
+../Third/Lvgl/src/stdlib/builtin/lv_string_builtin.c:175:8:lv_strlen	0	static
+../Third/Lvgl/src/stdlib/builtin/lv_string_builtin.c:183:8:lv_strncpy	8	static
+../Third/Lvgl/src/stdlib/builtin/lv_string_builtin.c:193:8:lv_strcpy	8	static
+../Third/Lvgl/src/stdlib/builtin/lv_string_builtin.c:200:9:lv_strcmp	0	static
+../Third/Lvgl/src/stdlib/builtin/lv_string_builtin.c:209:8:lv_strdup	16	static
